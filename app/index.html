@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi Region DevOps</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+    <h1>🌍 Multi Region DevOps Project</h1>
+    <p id="region">Loading region...</p>
+
+<script>
+fetch("/api/region")
+.then(res => res.json())
+.then(data => {
+    document.getElementById("region").innerText =
+        "Running in: " + data.region;
+});
+</script>
+</body>
+</html>
